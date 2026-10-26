@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.8.1 Solution</title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        //user input for shape type
+        let shape = prompt("What is the shape you want to calculate the perimeter?")
+        if(shape=="rectangle"){
+        // write here the code to calculate the perimeter of a rectangle
+        //get length and width of the rectangel from the user
+        let l = parseFloat(prompt("What is the length of the rectangle in cm?"));
+        let w = parseFloat(prompt("What is the width of the rectangle in cm?"));
+        //calculate the perimeter p
+        let p = 2*l+2*w;
+        alert("The perimeter of the "+shape+" is "+p+"cm.")
+        }
+        else{
+        // write here the code to calculate the perimeter of a rectangle 
+        //get the radius of the circle from the user
+        let r = parseFloat(prompt("What is the radius of the circle in cm?"));
+        //use the exact value of p and calculate the surface rounded to the second decimal place
+        const PI = Math.PI;
+        let p = Math.round(2*PI*r*100)/100;
+        alert("The perimeter of the "+shape+" is "+p+"cm.")
+        }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+</html lang=en>
+
+<head>
+    <title>Exercise 4.3.1 Solution Advanced </title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+
+<body style="text-align: center;">
+    <h1>
+        Manipulation of HTML elements
+    </h1>
+    <h2 id=imageCaption>
+        Winter Image
+    </h2>
+    <img id="imageSeason" src="Pictures/Winter.jpg" width="400" height="300">
+    <p id="oldText"> Click the button to change the look of the HTML elements.</p>
+    <button onclick="changeLook()">Click me!</button>
+    <script>
+        let winter = true;
+        function changeLook() {
+            if (winter) {
+                //get the image caption
+                let imCaption = document.getElementById("imageCaption");
+                //change the css properties of the image caption
+                imCaption.innerHTML = "Summer Image";
+                imCaption.style.backgroundColor = "orange";
+                imCaption.style.color = "red";
+                imCaption.style.border = "thick solid";
+                //change the source of the image season
+                document.getElementById("imageSeason").src = "Pictures/Summer.jpg";
+                //change the text
+                document.getElementById("oldText").innerHTML = "Summer look of HTML elements";
+                //change the look variable
+                winter=false;
+            }
+            else {
+                //get the image caption
+                let imCaption = document.getElementById("imageCaption");
+                //change the css properties of the image caption
+                imCaption.innerHTML = "Winter Image";
+                imCaption.style.backgroundColor = "lightblue";
+                imCaption.style.color = "white";
+                //imCaption.style.border = "thick solid";
+                //change the source of the image season
+                document.getElementById("imageSeason").src = "Pictures/Winter.jpg";
+                //change the text
+                document.getElementById("oldText").innerHTML = "Winter look of HTML elements";
+                //change the look variable
+                winter=true;
+            }
+
+
+        }
+    </script>
+</body>
+
+</html>

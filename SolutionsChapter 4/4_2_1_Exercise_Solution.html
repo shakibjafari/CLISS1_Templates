@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> 4.2.1 Manipulating CSS properties</title>
+    </head>
+    <body>
+        <img id="fox" src="Pictures/Fox.png" style="position:absolute;">
+        <button onclick="hide()"> Hide</button>
+        <button onclick="show()"> Show</button>
+        <script>
+            //get the fox image element
+            var fox=document.getElementById("fox");
+            //User input for width and height
+            let width= parseInt(prompt("Please enter the width: "));
+            let height= parseInt(prompt("Please enter the height: "));
+            //change the width of the fox image (example: 1200x800)
+            fox.style.width=width+"px";
+            fox.style.height=height+"px";
+
+            //shows the foc on the top right
+            fox.style.right="0px";
+            fox.style.top="0px";
+
+            //shows fox in the absolute center
+            //fox.style.left="50%";
+            //fox.style.bottom="50%";
+
+            //Ask the user for the background colour of the window
+            let colour=prompt("Please enter the background colour of the window: ");
+            document.body.style.backgroundColor=colour;
+
+            //function to let the fox dissapear
+            function hide()
+            {
+                //code here to let the fox disappear
+                fox.style.visibility="hidden";
+            }
+            //function to show the fox
+            function show()
+            {
+                fox.style.visibility="visible";
+            }
+
+
+
+        </script>
+    </body>
+</html>

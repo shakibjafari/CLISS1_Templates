@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.6.1 Solution </title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        let intVar=prompt("Please provide an integer number."); //integer variable
+        let decVar=prompt("Please provide a decimal number."); //decimal variable
+        
+        //a)You will notice that the result is wrong 
+        //because you concatenate strings and do not add up numbers
+        let sum=intVar+decVar;
+        console.log("a) The result is: "+sum);
+
+        //b)The sum is correct both numbers were transformed into decimal numbers
+        sum=parseFloat(intVar)+parseFloat(decVar);
+        console.log("b) The result is: "+sum);
+
+        //c)The sum is rounded down as the numbers were transformed into integers numbers
+        sum=parseInt(intVar)+parseInt(decVar);
+        console.log("c) The result is: "+sum);
+        </script>
+    </body>
+</html>

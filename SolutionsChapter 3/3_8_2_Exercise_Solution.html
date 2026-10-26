@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.8.2 Solution</title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        //user input for shape type
+        let shape = prompt("What is the shape you want to calculate the surface?")
+        //
+        if(shape=="rectangle"){
+        // write here the code to calculate the surface of a rectangle
+        //get length and width of the rectangle from the user
+        let l = parseFloat(prompt("What is the length of the rectangle in cm?"));
+        let w = parseFloat(prompt("What is the width of the rectangle in cm?"));
+        //the surface is calculated
+        let s = l*w;
+        alert("The surface of the "+shape+" is "+s+"cm.")
+        }
+        else{
+        // write here the code to calculate the surface of a circle
+        //get the radius of the circle form the user
+        let r = parseFloat(prompt("What is the radius of the circle in cm?"));
+        //Get the exact value of PI and calclate the surface s
+        const PI = Math.PI;
+        let s = Math.pow(r,2)*PI;
+        alert("The surface of the "+shape+" is "+s+"cm.")
+        }
+        </script>
+    </body>
+</html>

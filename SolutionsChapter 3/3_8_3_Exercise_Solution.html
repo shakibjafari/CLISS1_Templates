@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.8.3 Solution </title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        //get the values for the file size and download speed by using the prompt method
+        let fileSize= parseFloat(prompt("What is size of your file in MB?"));
+        let downloadSpeed= parseFloat(prompt("What is your download speed in MBit/s?"));
+        //1byte=8bit -->divide the download speed by 8 =download speed in MByte/s
+        let downloadSpeedInByte=downloadSpeed/8;
+        //in order to get the remaining time divide the file size by the download speed in MByte/s
+        let remainingTime=fileSize/downloadSpeedInByte;
+        alert("The remaining donwload time is "+remainingTime+" seconds.")
+        </script>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Variable Rules and Datatypes</title>
+</head>
+<body>
+
+    <script>
+        // 1. Double Declaration Error with 'let'
+        let x = "John Doe";
+        // let x = 0; // -> SyntaxError: 'x' has already been declared
+
+        // 2. Block Scope Example
+        {
+            let blockVar = 2; // This variable lives ONLY inside these curly brackets
+        }
+        console.log(blockVar);
+
+        // 3. Immutability of 'const'
+        const PI = 3.14159;
+        // PI = 3.14; // -> TypeError: Assignment to constant variable.
+
+        // 4. Checking Datatypes using typeof()
+        let length = 16;          // Number
+        let lastName = "Schubert"; // String
+        let isJavaScriptFun = true; // Boolean
+
+        console.log(typeof length);          // Output: "number"
+        console.log(typeof lastName);        // Output: "string"
+        console.log(typeof isJavaScriptFun); // Output: "boolean"
+    </script>
+
+</body>
+</html>

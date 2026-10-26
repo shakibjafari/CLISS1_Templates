@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 3.6.1</title>
+</head>
+<body>
+
+    <script>
+        // Getting two inputs from the user
+        let input1 = prompt("Please enter a whole number (e.g., 5):");
+        let input2 = prompt("Please enter a decimal number (e.g., 2.5):");
+
+        // a) Add up both variables without conversion
+        console.log("a) Without conversion: " + (input1 + input2)); 
+        // If inputs are 5 and 2.5, output is: "52.5"
+
+        let decNum = parseFloat(input1) + parseFloat(input2);
+        console.log("b) With parseFloat: " + decNum);
+
+        let wholeNum = parseInt(input1) + parseInt(input2);
+        console.log("c) With parseInt: " + wholeNum);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.8.7 Solution </title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        //get a number in years from the user
+        let numberInYears=parseFloat(prompt("Give a number in years."));
+        //the variable multiplier is used to determine the total amount of the next time step
+        //years->days->hours->minutes->seconds
+        let multiplier=365.0; //1year=265days
+        let days=Math.floor(numberInYears*multiplier);
+        multiplier*=24.0; //1day=24hours
+        let hours=Math.floor(numberInYears*multiplier%24);
+        multiplier*=60.0; //1hour=60minutes
+        let minutes=Math.floor(numberInYears*multiplier%60);
+        multiplier*=60.0; //1minute=60seconds
+        let seconds=Math.floor(numberInYears*multiplier%60);
+        let outputString=numberInYears+"="+days+"d "+hours+"h "+minutes+"min "+seconds+"s";
+        alert(outputString);
+        </script>
+    </body>
+</html>
