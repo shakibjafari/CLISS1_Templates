@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+</html lang=en>
+    <head>
+        <title>
+            Exercise 3.8.6
+        </title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <script>
+         let pYear=parseFloat(prompt("Type in a decimal number of years for conversion:"));
+         console.log("pYear="+pYear);
+         let pDays=roundNumber(pYear*365);
+         console.log("pdays="+pDays);
+         let rDays=Math.floor(pDays);
+         console.log("rDays="+rDays);
+         let pHours=roundNumber((pDays-rDays)*24.0);
+         console.log("pHours="+pHours);
+         let rHours=Math.floor(pHours);
+         console.log("rHours="+rHours);
+         let pMinutes=roundNumber((pHours-rHours)*60.0);
+         console.log("pMinutes="+pMinutes);
+         let rMinutes=Math.floor(pMinutes);
+         console.log("rMinutes="+rMinutes);
+         let pSeconds=roundNumber((pMinutes-rMinutes)*60.0);
+         console.log("pSeconds="+pSeconds);
+         let rSeconds=Math.floor(pSeconds);
+         console.log("rSeconds="+rSeconds);
+         let pMilliseconds=(pSeconds-rSeconds)*1000.0;
+         console.log("pMilliseconds="+pMilliseconds);
+         let rMilliseconds=Math.round(pMilliseconds);
+         console.log("rMilliseconds="+rMilliseconds);
+         alert(pYear+"years ="+rDays+"days "+rHours+"hours "+rMinutes+"minutes "+rSeconds+"seconds "+rMilliseconds+ "milliseconds")
+         function roundNumber(pNumber)
+         {
+             return Math.round(pNumber*1000000)/1000000;
+         }
+        </script>
+    </body>
+<html>   

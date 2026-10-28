@@ -2,33 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Variable Rules and Datatypes</title>
+    <title></title>
 </head>
 <body>
-
+<img id="cardImage" src="card.jpg">
+<button onclick="activateCard()">open card</button>
+<h1 id="mainTitle">Birthday</h1>
+<p id="message">have a nice year</p>
     <script>
-        // 1. Double Declaration Error with 'let'
-        let x = "John Doe";
-        // let x = 0; // -> SyntaxError: 'x' has already been declared
+        document.getElementById("cardImage").addEventListener("click");
 
-        // 2. Block Scope Example
-        {
-            let blockVar = 2; // This variable lives ONLY inside these curly brackets
+        function activateCard() {
+            document.body.style.backgroundColor = "lightblue";
+            document.getElementById("cardImage").style.height = "'300px";
+            document.getElementById("cardImage").style.width = "300px";
+            document.getElementById("mainTitle").style.color = "purple";
+            document.getElementById("mainTitle").style.fontSize = "20px";
+            document.getElementById("message").style.color = "green";
+            document.getElementById("message").style.fontSize = "20px";
         }
-        console.log(blockVar);
-
-        // 3. Immutability of 'const'
-        const PI = 3.14159;
-        // PI = 3.14; // -> TypeError: Assignment to constant variable.
-
-        // 4. Checking Datatypes using typeof()
-        let length = 16;          // Number
-        let lastName = "Schubert"; // String
-        let isJavaScriptFun = true; // Boolean
-
-        console.log(typeof length);          // Output: "number"
-        console.log(typeof lastName);        // Output: "string"
-        console.log(typeof isJavaScriptFun); // Output: "boolean"
+        
+         
     </script>
 
 </body>

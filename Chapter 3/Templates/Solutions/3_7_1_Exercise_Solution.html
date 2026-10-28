@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.7.1 Solution </title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        // Asking the user for integer numbers
+        let intVar1=parseInt(prompt("1st integer number:")); 
+        let intVar2=parseInt(prompt("2nd integer number:")); 
+        
+        //a) largest number
+        let max=Math.max(intVar1,intVar2);
+        console.log("Maximum number: "+max);
+
+        //b)Calculate the average and round up
+        let average=(intVar1+intVar2)/2;
+        let roundedAverage=Math.ceil(average);
+        console.log("Average: "+average);
+        console.log("Rounded average: "+roundedAverage);
+
+        //c) Exact number of PI
+        console.log("PI="+Math.PI);
+
+        //d)Create a random number
+        let min=Math.min(intVar1,intVar2);
+        let randomNumber=Math.floor(Math.random()*(max-min+1)+min);
+        console.log("Random number ["+min+","+max+"]: "+randomNumber);
+        </script>
+    </body>
+</html>

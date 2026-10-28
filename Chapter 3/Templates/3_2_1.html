@@ -7,7 +7,18 @@
     <body>
         <h2>JS Fundamentals</h2>
         <script>
-        prompt("What is your name? \nEnter your first and last name.");
+        let radius = parseFloat(prompt("Enter the radius"))
+        let hight = parseFloat(prompt("Enter the hight"))
+        const pi=Math.PI
+
+        let valume = pi * (radius**2) * hight;
+        valume = valume.toFixed(3);
+
+
+        alert("the valume of the cylender is" + valume);
+
+
+
 
         </script>
     </body>

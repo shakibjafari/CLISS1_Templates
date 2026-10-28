@@ -5,11 +5,19 @@
     <meta charset="UTF-8">
     </head>
     <body>
+        <h1 id="">happy birthday</h1>
         <h2>JS Fundamentals</h2>
+        <img id="fox" src="fox.jpg">
+        <button onclick="hideimg()">click to hideimg</button>
+        <button onclick="showfox()">click to showimg</button>
         <script>
-           alert("Welcome to my Webpage!");
-        prompt("What is your name? ");
+        function hideimg() {
+            document.getElementById("fox").style.visibility = "hidden";
+        }
         
+         function showfox() {
+            document.getElementById("fox").style.visibility = "visible";
+        }
         </script>
     </body>
 </html>

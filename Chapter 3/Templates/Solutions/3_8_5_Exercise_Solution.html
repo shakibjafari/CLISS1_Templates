@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+    <title>Exercise 3.8.5 Solution </title>
+    <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>JS Fundamentals</h2>
+        <script>
+        //receive the 3 numbers from the user
+         let number1=parseInt(prompt("Please provide the first number out of 3."));
+         let number2=parseInt(prompt("Please provide the second number out of 3."));
+         let number3=parseInt(prompt("Please provide the third number out of 3."));
+         //calculate the sum
+         let sum=number1+number2+number3;
+         //calculate the average and round the number by using the method ceil
+         let average=Math.ceil(sum/3);
+         //using the Math libarry to calculate the minimum and maximum of the 3 numbers
+         let minimum=Math.min(number1,number2,number3);
+         let maximum=Math.max(number1,number2,number3);
+        
+         alert("Numbers given: ["+number1+", "+number2+", "+number3+"]\n"+
+                "The sum is: "+sum+" \n"+
+                "The average is: "+average+"\n"+
+                "The minimum is: "+minimum+"\n"+
+                "The maximum is: "+maximum);
+        </script>
+    </body>
+</html>
