@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+        <title>
+            Logical operators example
+        </title>
+        <meta charset="UTF-8">
+    </head>
+    
+    <body>
+        <script>
+            let math= parseFloat(prompt("the grade from your last Math test"));
+            let English= parseFloat(prompt("the grade from your last English test"));
+            let French= parseFloat(prompt("the grade from your last French test"));
+
+            let biggest = Math.max(math, English, French);
+
+            if (biggest < English) {
+                biggest = English;
+            }
+
+            if(English < French){
+                    biggest = French;
+                }
+                alert("your biggest number is "+biggest);
+            
+
+        </script>
+    </body>
+</html>

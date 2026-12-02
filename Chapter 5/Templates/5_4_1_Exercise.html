@@ -22,15 +22,24 @@
             </div>
         <script>
         "use strict";
+        const Username ="JafAh724"
+        const Password ="12345678"
         document.getElementById("loginButton").addEventListener("click", userLogin)
 
         //here should the constants for username and password be declared
 
         function userLogin ()
         {
-            //write here your function when the user wants to login in
-            //...
+        let user = document.getElementById("userNameField").value;
+        let pass = document.getElementById("passwordField").value;
+
+        if (user === Username && pass=== Password){
+            document.write("Login is successful!")
+                }
+                else {
+                    document.write("Wrong username and password!")
+                }
     }
         </script>
     </body>
-</html>
+</html>  
