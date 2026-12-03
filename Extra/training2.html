@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Training 2</title>
+</head>
+<body>
+
+    <p>Enter box width (50 to 400): <input type="text" id="widthInput"></p>
+    <button onclick="resizeBox()">Resize Box</button>
+
+    <p id="statusText">Current width: 100px</p>
+
+    <!-- The box whose width, color, and border you will change -->
+    <div id="magicBox" style="width: 100px; height: 100px; background-color: gray; border: 2px solid black;"></div>
+
+    <script>
+        // Write your code here!
+    function resizeBox () {
+    let newWidth = parseInt(document.getElementById("widthInput").value);
+    document.getElementById("statusText").innerHTML = "Current width: " + newWidth + "px";
+    document.getElementById("magicBox").style.width = newWidth + "px";
+    
+
+
+    if (newWidth > 250) {
+    document.getElementById("magicBox").style.backgroundColor = "red";
+    document.getElementById("magicBox").style.border = "5px solid black";
+    }
+
+    else if (newWidth >= 150)
+    document.getElementById("magicBox").style.backgroundColor = "orange";
+    
+
+    else {
+    document.getElementById("magicBox").style.backgroundColor = "green";
+    }
+}
+    </script>
+
+</body>
+</html>

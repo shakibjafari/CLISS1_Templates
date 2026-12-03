@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Training 1</title>
+</head>
+<body>
+
+    <input type="text" id="nameInput" placeholder="Your name">
+    <input type="text" id="colorInput" placeholder="Color (e.g. red, blue)">
+    <button onclick="changeGreeting()">Update Greeting</button>
+
+    <h1 id="greetingTitle">Hello!</h1>
+
+    <script>
+        // Write your code here!
+        function changeGreeting () {
+            let text = document.getElementById("nameInput").value;
+            let color = document.getElementById("colorInput").value;
+            document.getElementById("greetingTitle").innerHTML = "Welcome, " + text;
+            document.getElementById("greetingTitle").style.color=color;
+        }
+
+    </script>
+
+</body>
+</html>
