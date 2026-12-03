@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RPG Battle Arena</title>
+</head>
+<body>
+
+    <!-- SECTION 1: Hero Setup (.value inputs) -->
+    <h1>RPG Battle Arena</h1>
+    <div id="setupSection">
+        <p>
+            Hero Name: <input type="text" id="heroNameInput" placeholder="Enter your name">
+            Weapon (Sword / Magic / Bow): <input type="text" id="weaponInput" placeholder="Sword">
+            <button onclick="startBattle()">Start Battle</button>
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- SECTION 2: Fighters & Visual Health Bars (.innerHTML & .style) -->
+     
+    <div>
+        <h2 id="heroTitle">Hero: Waiting...</h2>
+        <p id="heroHPText">Hero HP: 200 / 200</p>
+        <!-- Health bar box whose width & color JS will change -->
+        <div id="heroHealthBar" style="width: 200px; height: 25px; background-color: green; border: 2px solid black;"></div>
+    </div>
+
+    <br>
+
+    <div>
+        <h2 id="monsterTitle">Monster: Shadow Dragon</h2>
+        <!-- Monster image whose .src JS can swap later -->
+        <img id="monsterImg" src="https://placeholder.com" width="150" height="150">
+        <p id="monsterHPText">Monster HP: 200 / 200</p>
+        <div id="monsterHealthBar" style="width: 200px; height: 25px; background-color: green; border: 2px solid black;"></div>
+    </div>
+
+    <hr>
+
+    <!-- SECTION 3: Battle Actions & Secret Code -->
+    <div>
+        <button onclick="attackMonster()">Attack</button>
+        <button onclick="specialAttack()">Special Power</button>
+        <button onclick="healHero()">Heal Potion</button>
+    </div>
+
+    <p>
+        Secret Code: <input type="text" id="secretCodeInput" placeholder="Enter secret code">
+        <button onclick="redeemCode()">Redeem</button>
+    </p>
+
+    <!-- SECTION 4: Live Battle Log (.innerHTML & .style) -->
+    <div id="battleLogBox" style="border: 2px solid black; padding: 10px; width: 400px;">
+        <p id="battleLog">Enter your hero name and click Start Battle!</p>
+    </div>
+
+    <script>
+        // Milestone 2, 3, and 4 JavaScript code will go here!
+    </script>
+
+</body>
+</html>
