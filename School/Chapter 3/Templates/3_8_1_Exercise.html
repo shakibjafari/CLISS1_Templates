@@ -7,7 +7,26 @@
     <body>
         <h2>JS Fundamentals</h2>
         <script>
-        let shape = prompt("What is the shape you want to calculate the perimeter?");
+        let shape = prompt("What is the shape")
+        if (shape== "rectangle") {
+        let length = prompt("What is the height of rectangle")
+        let width = prompt("What is the width of the rectangle")
+
+        let sum= 2*length+2*width;
+        alert("the parameter of the rectangle is: " + sum)
+        }
+
+        else if (shape == "circle") {
+        alert("Unfortuneltly we don't have this shape ")
+        }
+
+        else {
+        alert("this shape is unavalible")
+        }
+        </script>
+    </body>
+</html>
+let shape = prompt("What is the shape you want to calculate the perimeter?");
         if(shape=="rectangle"){
 
         let length=parseFloat(prompt("What is the lenght of the rectangle in cm"));
@@ -16,6 +35,3 @@
         let sum=2*length+2*width;
         alert("The parameter of the rectangle is "+sum);
         }
-        </script>
-    </body>
-</html>

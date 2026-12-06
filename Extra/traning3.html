@@ -4,10 +4,25 @@
     <meta charset="UTF-8">
     <title>Document</title>
 </head>
-<button onclick="ClickBtn" id="text"></button>
 <body>
+    <button onclick="activateCard()">open card</button>
+    <div id="border">
+<h1 id="hello">Hello Visitor</h1>
+<h2 id="see">Here You Can See</h2>
+<p id="start">The Game Will Start</p>
+    <div id="insideBorder"><input type="text" id="yourname"></div>
+</div>
     <script>
-        document.getElementById("text").style.backgroundColor= blue
+        function activateCard() {
+        document.getElementById("hello").style.backgroundColor= "blue";
+        document.getElementById("border").style.border= "solid";
+        document.getElementById("insideBorder").style.border= "solid";
+        }
+        function text() {
+        document.getElementById("yourname").style.height = "300px";
+        document.getElementById("yourname").style.width = "300px";
+        document.getElementById("yourname").style.width = "300px";
+        }
     </script>
 </body>
 </html>
