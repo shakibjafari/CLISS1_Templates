@@ -28,17 +28,74 @@
         <img src="" id="fineImage">
     </div>
 
-    <img src id="fineImage">
+
+
+
     <script>
         //start coding here
-        
+        let totalFine = 0;
+        let totalPermis = 0;
+
+        document.getElementById("checkBtn").addEventListener("click", checker);
+        document.getElementById("resetBtn").addEventListener("click", reset);
+
         function checker() {
-           
+
+            let limit = parseFloat(document.getElementById("speedLimit").value);
+            let speed = parseFloat(document.getElementById("carSpeed").value);
+            let overSpeed = speed - limit;
+
+            if (isNaN(limit) || isNaN(speed)) {
+                document.getElementById("message").innerHTML = "Please enter valid numbers.";
+                document.getElementById("message").style.color = "black";
+                document.getElementById("fineImage").src = "";
+            }
+            else if (overSpeed <= 0) {
+                totalFine = totalFine + 0;
+                document.getElementById("message").innerHTML = "You are driving within the speed limit.";
+                document.getElementById("message").style.color = "green";
+                document.getElementById("fineImage").src = "Images_Task2/no_fine.png"
+            }
+
+            else if (overSpeed <= 20) {
+                totalFine = totalFine + 50;
+                document.getElementById("message").innerHTML = "Speeding! Fine: €50";
+                document.getElementById("message").style.color = "red";
+                document.getElementById("fineImage").src = "Images_Task2/50_fine.png"
+            }
+
+
+            else if (overSpeed <= 50) {
+                totalFine = totalFine + 145;
+                document.getElementById("message").innerHTML = "Speeding! Fine: €145";
+                document.getElementById("message").style.color = "red";
+                document.getElementById("fineImage").src = "Images_Task2/145_fine.png"
+            }
+
+
+            else {
+                totalFine = totalFine + 500;
+                totalPermis = totalPermis + 1;
+                document.getElementById("message").innerHTML = "Excessive speeding! Permit withdrawn!";
+                document.getElementById("message").style.color = "darkred";
+                document.getElementById("fineImage").src = "Images_Task2/Driving_License_Withdrawn.png"
+
+            }
+            document.getElementById("fineTotalTxt").innerHTML = "Total Fines: €" + totalFine;
+            document.getElementById("permitsTxt").innerHTML = "Total Permits Withdrawn: " + totalPermis;
+
         }
 
-       
+
         function reset() {
-           
+            totalFine = 0;
+            totalPermis = 0;
+            document.getElementById("message").innerHTML = "";
+            document.getElementById("fineTotalTxt").innerHTML = "Total Fines: €0";
+            document.getElementById("permitsTxt").innerHTML = "Total Permits Withdrawn: 0";
+            document.getElementById("speedLimit").value = 0;
+            document.getElementById("carSpeed").value = 0;
+            document.getElementById("fineImage").src = "";
         }
 
 

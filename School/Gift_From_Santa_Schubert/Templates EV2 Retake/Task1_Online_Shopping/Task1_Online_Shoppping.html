@@ -17,7 +17,8 @@
 
         <div>
             <label>Item price:</label><input type="text" id="itemPriceInput"> <button id="addBtn">Add</button><br><br>
-            <label>Credit limit: </label><input type="text" id="creditLimitInput"> <button id="checkBtn">Check</button><br><br>  
+            <label>Credit limit: </label><input type="text" id="creditLimitInput"> <button
+                id="checkBtn">Check</button><br><br>
             <h2 id="message">Here is the message written that should be displayed. </h2>
         </div>
 
@@ -31,27 +32,37 @@
         document.getElementById("addBtn").addEventListener("click", add);
         document.getElementById("checkBtn").addEventListener("click", check);
 
+
         function add() {
             let itemPrice = parseFloat(document.getElementById("itemPriceInput").value);
-            sum=sum+itemPrice;
-            console.log(sum);
+            if (isNaN(itemPrice) == true) {
+                document.getElementById("message").innerHTML = "Please enter a valid price.";
+                document.getElementById("message").style.color = "black";
+            }
+            else {
+                sum = sum + itemPrice;
+                document.getElementById("message").innerHTML = "The total amount of all items is " + sum + " €";
+                document.getElementById("message").style.color = "black";
+            }
         }
 
         function check() {
-            let creditLimit = document.getElementById("creditLimitInput").value;
-            if (sum>creditLimit) {
-                document.getElementById("message").innerHTML="your item price is more than your credit card"
-                document.getElementById("message").style.color="red";
+            let creditLimit = parseFloat(document.getElementById("creditLimitInput").value);
+            if (isNaN(creditLimit) || sum == 0) {
+                document.getElementById("message").innerHTML = "Please provide information ";
             }
-
-            else{
-                document.getElementById("message").innerHTML="your item price is less than your credit card"
-                document.getElementById("message").style.color="green";
-
+            else if (sum > creditLimit) {
+                document.getElementById("message").innerHTML = "Your credit card limit is not high enough(" + creditLimit + "€). The total amount is " + sum + "€.";
+                document.getElementById("message").style.color = "red";
             }
-            
+            else {
+                let remaining = creditLimit - sum;
+                document.getElementById("message").innerHTML = "Your credit card has been charged with " + sum + "€. Your remaining amount on your credit card is " + remaining + "€.";
+                document.getElementById("message").style.color = "green";
+                sum = 0;
+            }
         }
- 
+
 
     </script>
 </body>
